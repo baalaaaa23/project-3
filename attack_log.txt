@@ -1,0 +1,7 @@
+2026-06-22 15:20:20 - Manual login FAILED — User: admin | Pass: bala2310 | Fails: 1/5
+2026-06-22 15:29:48 - Manual login FAILED — User: balu | Pass: 12345678 | Fails: 1/5
+2026-06-22 15:30:23 - Manual login FAILED — User: balu | Pass: 12345678 | Fails: 2/5
+2026-06-22 15:58:33 - Manual login SUCCESS — User: balu
+2026-06-22 15:58:33 - User='balu' | Status=SUCCESS
+2026-06-22 15:58:49 - Manual login FAILED — User: balu | Fails: 1/5
+2026-06-22 15:58:49 - User='balu' | Status=FAILED
